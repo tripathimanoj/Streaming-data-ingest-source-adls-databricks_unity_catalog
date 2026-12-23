@@ -1,0 +1,189 @@
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_065501_943142.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_065501_943142.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_065501_943142.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_065501_943142.csv
+Uploading report/report_data_20261223_065501_943142.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_065501_943142.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_070002_239000.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_070002_239000.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_070002_239000.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_070002_239000.csv
+Uploading report/report_data_20261223_070002_239000.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_070002_239000.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_070501_618484.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_070501_618484.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_070501_618484.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_070501_618484.csv
+Uploading report/report_data_20261223_070501_618484.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_070501_618484.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_071001_801511.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_071001_801511.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_071001_801511.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_071001_801511.csv
+Uploading report/report_data_20261223_071001_801511.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_071001_801511.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_072401_916676.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_072401_916676.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_072401_916676.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_072401_916676.csv
+Uploading report/report_data_20261223_072401_916676.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_072401_916676.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_072701_729369.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_072701_729369.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_072701_729369.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_072701_729369.csv
+Uploading report/report_data_20261223_072701_729369.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_072701_729369.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_073002_103915.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_073002_103915.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_073002_103915.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_073002_103915.csv
+Uploading report/report_data_20261223_073002_103915.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_073002_103915.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_073301_964983.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_073301_964983.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_073301_964983.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_073301_964983.csv
+Uploading report/report_data_20261223_073301_964983.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_073301_964983.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_073601_900772.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_073601_900772.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_073601_900772.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: medical/medical_data_20261223_073601_900772.csv
+Uploading report/report_data_20261223_073601_900772.csv
+
+Alive[################################################################]  100.0000%
+Finished[#############################################################]  100.0000%
+Uploaded: report/report_data_20261223_073601_900772.csv
+Done. Uploaded 2 new CSV file(s) to raw.
+
+------------------------------------------------------------------------------------------------------------------------
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_080402_422183.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_080402_422183.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_080402_422183.csv
+ERROR: HTTPSConnection(host='manoj2312.blob.core.windows.net', port=443): Failed to resolve 'manoj2312.blob.core.windows.net' ([Errno -2] Name or service not known)
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_080602_210346.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_080602_210346.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_080602_210346.csv
+ERROR: HTTPSConnection(host='manoj2312.blob.core.windows.net', port=443): Failed to resolve 'manoj2312.blob.core.windows.net' ([Errno -2] Name or service not known)
+Generating CSV files...
+CSV files generated successfully!
+Medical file: /mnt/d/streaming_data/source/medical/medical_data_20261223_080802_155513.csv
+Report file: /mnt/d/streaming_data/source/report/report_data_20261223_080802_155513.csv
+Total medical records: 10
+Total report records: 10
+Uploading medical/medical_data_20261223_080802_155513.csv
+ERROR: HTTPSConnection(host='manoj2312.blob.core.windows.net', port=443): Failed to resolve 'manoj2312.blob.core.windows.net' ([Errno -2] Name or service not known)
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.
+ERROR: No Azure CLI login. Sign in with your service principal first.

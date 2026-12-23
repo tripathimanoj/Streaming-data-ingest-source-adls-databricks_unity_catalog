@@ -1,0 +1,11 @@
+patient_id,patient_name,age,department,visit_date,consultation_fee
+5b509e14-f333-432c-aa9b-d81d62021a88,Simran,31,Neurology,2026-12-23,1510
+2a35c254-c584-4be3-9954-f6d979c0a265,Anjali,74,Cardiology,2026-12-23,722
+3ca76175-1bde-48fd-914f-e6763bd04087,Priya,42,General Medicine,2026-12-23,1752
+dec2a3b0-ec73-40fb-aa0c-3f323397e62e,Amit,38,Cardiology,2026-12-23,2665
+0f0d3b88-1094-44a8-85be-9a5e7b5226df,Amit,28,Orthopedics,2026-12-23,2652
+bc0e9917-1490-4b97-a42a-175730be27c5,Priya,19,Cardiology,2026-12-23,905
+442a914d-bb70-4622-ad62-a1820812c4b7,Amit,69,Neurology,2026-12-23,1799
+6736cf3e-3d5d-4840-9a55-a08eee53589e,Manoj,25,General Medicine,2026-12-23,507
+784af100-77a4-493d-8957-bcd6d8069cee,Neha,73,General Medicine,2026-12-23,1035
+7e4ad2bd-e15b-44f2-a021-83215be792c5,Anjali,20,Cardiology,2026-12-23,2349
